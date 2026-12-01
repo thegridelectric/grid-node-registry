@@ -41,15 +41,18 @@ from gnr.sema.types import GNodeGt
 DEV_UNIVERSE = "d1"
 KEENE = "d1.isone.me.versant.keene"
 NEWHAVEN = "d1.isone.ct.newhaven"
-# Each local market's homes. `beech1` and `beech2` are twins: two leaves
-# built from one spec, so two variants run head to head in one market; the
-# alias says nothing about the variant, which is only in the operational
-# params. A home that exists only as a simulation takes a number; a home
-# that stands in for one real house keeps its name.
+# Each local market's homes. `beech1` and `beech2` are twins, and so are
+# `elm1` and `elm2`: two leaves built from one spec, so two variants run
+# head to head in one market; the alias says nothing about the variant,
+# which is only in the operational params. A home that exists only as a
+# simulation takes a number; a home that stands in for one real house keeps
+# its name.
 KEENE_HOMES = (
     "beech1",
     "beech2",
     "elm",
+    "elm1",
+    "elm2",
     "fir",
     "larch",
     "maple",
@@ -59,11 +62,14 @@ KEENE_HOMES = (
 )
 NEWHAVEN_HOMES = ("hazel1", "orange1", "willow1")
 # The twins' TerminalAssets are named for the variant each one is for, since
-# a display name is the label a person reads: beech1 is the house that uses
-# all its tanks, beech2 the one that uses only its buffer.
+# a display name is the label a person reads: the first of a pair is the
+# house that uses all its tanks, the second the one that uses only its
+# buffer.
 TWIN_DISPLAY_NAMES: dict[str, str] = {
     f"{KEENE}.beech1.ta": "beech-at",
     f"{KEENE}.beech2.ta": "beech-buf",
+    f"{KEENE}.elm1.ta": "elm-at",
+    f"{KEENE}.elm2.ta": "elm-buf",
 }
 # willow is the dev universe's non-Active home: Pending and locationless —
 # the posture every physical GNode is born into (pending-first); location

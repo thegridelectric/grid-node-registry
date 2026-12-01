@@ -38,3 +38,6 @@ def test_twins_are_named_for_their_variant():
     assert by_alias["d1.isone.me.versant.keene.beech1.ta"] == "beech-at"
     assert by_alias["d1.isone.me.versant.keene.beech2.ta"] == "beech-buf"
     assert by_alias["d1.isone.me.versant.keene.beech1.scada"] == "Beech1 Scada"
+    assert by_alias["d1.isone.me.versant.keene.elm1.ta"] == "elm-at"
+    assert by_alias["d1.isone.me.versant.keene.elm2.ta"] == "elm-buf"
+    assert by_alias["d1.isone.me.versant.keene.elm.ta"] == "Elm"
