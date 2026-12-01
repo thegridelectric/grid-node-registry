@@ -1,0 +1,11 @@
+{
+  "TypeName": "g.node.gt",
+  "Version": "006",
+  "GNodeId": "6d1ed0d7-680b-4c0e-93ba-937066347931",
+  "Alias": "d1.isone.me.versant.keene.elm2.ta",
+  "BaseClass": "TerminalAsset",
+  "GNodeClass": "TerminalAsset",
+  "Status": "Active",
+  "PositionPointId": "7173c8b8-eec4-41c8-b46a-b15632f5aee0",
+  "DisplayName": "elm-buf"
+}

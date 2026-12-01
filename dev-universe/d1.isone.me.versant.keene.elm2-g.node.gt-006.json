@@ -1,0 +1,11 @@
+{
+  "TypeName": "g.node.gt",
+  "Version": "006",
+  "GNodeId": "a3ddd2e1-e971-4b17-a2b8-7e76ff9443b2",
+  "Alias": "d1.isone.me.versant.keene.elm2",
+  "BaseClass": "LeafTransactiveNode",
+  "GNodeClass": "LeafTransactiveNode",
+  "Status": "Active",
+  "PositionPointId": "dca1ef9d-a41c-413c-a595-d54f4e0b68cd",
+  "DisplayName": "Elm2 LTN"
+}

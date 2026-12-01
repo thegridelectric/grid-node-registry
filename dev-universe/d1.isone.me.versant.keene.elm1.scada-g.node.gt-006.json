@@ -1,0 +1,10 @@
+{
+  "TypeName": "g.node.gt",
+  "Version": "006",
+  "GNodeId": "ed895253-8b48-4ec6-a366-55e815feddb4",
+  "Alias": "d1.isone.me.versant.keene.elm1.scada",
+  "BaseClass": "Logical",
+  "GNodeClass": "Scada",
+  "Status": "Active",
+  "DisplayName": "Elm1 Scada"
+}

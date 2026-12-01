@@ -127,7 +127,8 @@ TerminalAsset is the house ("Fir"), its scada and LTN append the class
 ("Fir Scada", "Fir LTN"), anything else is its last alias segment.
 The same default fills `gnr create` when no name is given. The twins'
 TerminalAssets are the exception: `beech1.ta` is "beech-at" and
-`beech2.ta` is "beech-buf", the variant each twin is for.
+`beech2.ta` is "beech-buf", the variant each twin is for, and `elm1.ta`
+and `elm2.ta` are "elm-at" and "elm-buf" in the same way.
 
 ## The public read API
 
