@@ -164,8 +164,16 @@ restart.
 
 Each push to `main` that changes the code, the migrations or the
 Dockerfile builds one image for linux/amd64 and linux/arm64 and pushes
-it to `ghcr.io/thegridelectric/grid-node-registry`, tagged with the full
-commit SHA and `latest`. Pin the SHA tag.
+it to `ghcr.io/thegridelectric/gnr`, tagged `<YYYYMMDD>__<short sha>`
+(the commit's UTC date and its first seven hex) and `latest`. Pin the
+dated tag:
+
+```
+docker pull ghcr.io/thegridelectric/gnr:20261126__3e9c863
+```
+
+The full commit sha is inside the image as the label
+`org.opencontainers.image.revision`.
 
 The image runs `gnr`, and its command picks the process (`rabbit` by
 default). It has no `.env`: every setting is a `GNR_` environment
@@ -178,7 +186,12 @@ docker run --env-file gnr.env <image> seed-dev --wipe
 docker run --env-file gnr.env <image> rabbit
 ```
 
-To build it locally: `docker build -t gnr .`
+To build it locally, with the same tag grammar and a `__dirty` suffix
+so it cannot be mistaken for a published image:
+
+```
+docker build -t gnr:$(TZ=UTC git show -s --format=%cd --date=format-local:%Y%m%d)__$(git rev-parse --short=7 HEAD)__dirty .
+```
 
 ## New instance — bring-up and populate
 
