@@ -1,8 +1,8 @@
 # syntax=docker/dockerfile:1
 #
-# The registry as one image:
-#
-#     docker build -t gnr .
+# The registry as one image. CI publishes it as
+# ghcr.io/thegridelectric/gnr:<YYYYMMDD>__<short sha> (image.yml); a local
+# build takes the same tag with a __dirty suffix (README "The image").
 #
 # The image holds the gnr package with its locked dependencies and the
 # alembic migrations, and runs `gnr`. Its command picks the process:
