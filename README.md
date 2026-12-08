@@ -163,11 +163,12 @@ restart.
 
 ## The image
 
-Each push to `main` that changes the code, the migrations or the
-Dockerfile builds one image for linux/amd64 and linux/arm64 and pushes
-it to `ghcr.io/thegridelectric/gnr`, tagged `<YYYYMMDD>__<short sha>`
-(the commit's UTC date and its first seven hex) and `latest`. Pin the
-dated tag:
+Every push that changes the code, the migrations or the Dockerfile
+builds one image for linux/amd64 and linux/arm64, each platform on its
+own runner, and pushes it to `ghcr.io/thegridelectric/gnr`, tagged
+`<YYYYMMDD>__<short sha>` (the commit's UTC date and its first seven
+hex); a push to `main` also moves `latest`. A branch's image is what an
+experiment pins before the branch merges. Pin the dated tag:
 
 ```
 docker pull ghcr.io/thegridelectric/gnr:20261126__3e9c863
